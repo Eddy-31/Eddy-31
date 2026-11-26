@@ -2,9 +2,7 @@
 
 # I'm Ahmad Mustafa
 
-<img src="Portfolio.jpg" alt="Ahmad Mustafa" width="160" />
-
-# Hi 👋, I'm Ahmad Mustafa
+<img src="Portfolio.png" alt="Ahmad Mustafa" width="160" />
 
 ### Full Stack Web Developer - System Analyst
 
