@@ -1,8 +1,6 @@
 <div align="center">
 
-# I'm Ahmad Mustafa
-
-<img src="Portfolio.png" alt="Ahmad Mustafa" width="160" />
+<img src="Portfolio.png" alt="Ahmad Mustafa" width="660" />
 
 ### Full Stack Web Developer - System Analyst
 
